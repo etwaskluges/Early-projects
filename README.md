@@ -1,0 +1,42 @@
+# Frühe Web- und Android-Projekte (2013–2014)
+
+**Persönliche Projekte aus meiner Jugend · HTML, CSS, JavaScript, PHP, MySQL und Lua**
+
+Mit etwa 14 bis 16 Jahren habe ich ein Spieleportal für den Browser der PS Vita gebaut, mit den Mechaniken eines eigenen Browsergames experimentiert und meine ersten Android-Prototypen mit Corona SDK erstellt.
+
+## Was ich gebaut habe
+
+### VitaGame · Spieleportal für die PS Vita (2013)
+
+Ich wollte über den Browser der PS Vita Spiele finden und direkt aufrufen können. Dafür baute ich die Navigation und ein Spieleverzeichnis, band Spiele anderer Anbieter ein und probierte eine Offline-Seite aus. Mein Beitrag war das Portal mit seinen Seiten und der Navigation.
+
+### Browsergame Projekt V2 · Aufbau und Rohstoffe (2013)
+
+In PHP und MySQL habe ich ausprobiert, wie ein Browser-Strategiespiel den Fortschritt eines Spielers speichert. Man konnte ein Haus bauen oder Eisen abbauen. Die Seite zeigte die verbleibende Zeit an. Beim Aufruf prüfte PHP, ob die Aktion abgeschlossen war und der Spielstand aktualisiert werden konnte.
+
+Zwei Zeilen aus `bau.php` zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
+
+```php
+$zeit=time() + 600;
+```
+
+Beim Prüfen der Aktion berechnete ich daraus die verbleibenden Sekunden. `ausgabe()` las den gespeicherten Wert aus der Datenbank.
+
+```php
+$rest = ausgabe("haus_zeit") - time();
+```
+
+### Corona SDK · Android-Experimente (Mai 2014)
+
+Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut. Anhand der erhaltenen APKs lassen sich unterschiedliche Schwerpunkte erkennen.
+
+| Datum im APK | Prototyp | Was sich aus den Dateien ablesen lässt |
+| --- | --- | --- |
+| 24. Mai | Input-Test | Ein frühes Eingabe-Experiment mit paketiertem Lua-Code. Die gestartete App zeigt ein Textfeld für einen Vornamen. |
+| 24. Mai | ScanFiller | Lua-Module namens `login` und `userboard`. Aus Juni ist außerdem ein separater PHP-Prototyp unter demselben Namen erhalten. |
+| 26. Mai | Musikmodul | Schaltflächen für Wiedergabe, Stopp und Titelwechsel sowie zwei Audiodateien |
+| 27. Mai | Web-App-Modul | Schaltflächen für Zurück und Los in einem Web-App-Experiment |
+
+## Archivstand
+
+Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet. Aus den Corona-Projekten sind hier die fertig gebauten APKs mit paketiertem Lua-Code erhalten. Diese Archivfassung enthält die Projektdokumentation und die oben gezeigten Codezeilen.
