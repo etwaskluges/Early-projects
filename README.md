@@ -14,11 +14,13 @@ Dieses Repository dokumentiert ausgewählte erhaltene Projekte aus dieser Zeit: 
 
 VitaGame war mein eigenes PHP-basiertes Spieleportal für den Browser der PS Vita. Ich gestaltete die Startseite, die Navigation und die Spieleübersicht, band Spiele anderer Anbieter ein und probierte einen Offline-Modus aus. Dieser Stand stammt aus dem inneren Projektordner. Die Startseite nennt den 12. Februar 2013.
 
-[Quellstand und Experimente](archive/vitagame/) · [Spieleübersicht als Screenshot](docs/vitagame/spieleuebersicht.jpg)
+[Quellstand und Experimente](archive/vitagame/)
 
-![VitaGame-Startseite mit blauem Hintergrund und runden Navigationsknöpfen](docs/vitagame/startseite.jpg)
+| Startseite | Spieleübersicht |
+| --- | --- |
+| <img src="docs/vitagame/startseite.jpg" width="400" alt="VitaGame-Startseite mit blauem Hintergrund und runden Navigationsknöpfen"> | <img src="docs/vitagame/spieleuebersicht.jpg" width="400" alt="VitaGame-Spieleübersicht mit vier runden Spielekacheln"> |
 
-*Browseraufnahme der lokalen Archivvorschau mit dem historischen Layout. Alte Einbettungen und Tracking sind darin deaktiviert.*
+*Browseraufnahmen der lokalen Archivvorschau mit dem historischen Layout. Alte Einbettungen und Tracking sind darin deaktiviert.*
 
 ### Browsergame Projekt V2 · Aufbau und Rohstoffe (2013)
 
