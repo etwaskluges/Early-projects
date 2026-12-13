@@ -1,0 +1,40 @@
+body {color:blue;}
+#d3 {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 370px; top: 60px;
+}
+#text {
+   position: absolute;
+   height: auto; width: auto;
+   left: 350px; top: 170px;
+}
+#bhome {
+   position: absolute;
+   height: auto; width: auto;
+   left: 20px; top: 100px;
+}
+#bgame {
+   position: absolute;
+   height: auto; width: auto;
+   left: -80px; top: 200px;
+}
+#bbeta {
+   position: absolute;
+   height: auto; width: auto;
+   left: 100px; top: 200px;
+}
+#bfaq {
+   position: absolute;
+   height: auto; width: auto;
+   left: 15px; top: 300px;
+}
+html { 
+  background: url(hintergrund.jpg) no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+p.a {font-size:50px;font-family:Broadway;}

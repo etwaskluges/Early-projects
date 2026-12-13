@@ -1,0 +1,42 @@
+#triplex {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 175px; top: 75px;
+}
+#tower {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 635px; top: 30px;
+}
+#unitem {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 90px; top: 218px;
+}
+#space {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 750px; top: 218px;
+}
+#up {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 430px; top: 10px;
+}
+#down {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 430px; top: 450px;
+}
+#home {
+   position: absolute;
+   z-index: 1;
+   width: auto; height: auto;
+   left: 400px; top: 160px;
+}

@@ -8,7 +8,13 @@ Mit etwa 14 bis 16 Jahren habe ich ein Spieleportal für den Browser der PS Vita
 
 ### VitaGame · Spieleportal für die PS Vita (2013)
 
-Ich wollte über den Browser der PS Vita Spiele finden und direkt aufrufen können. Dafür baute ich die Navigation und ein Spieleverzeichnis, band Spiele anderer Anbieter ein und probierte eine Offline-Seite aus. Mein Beitrag war das Portal mit seinen Seiten und der Navigation.
+VitaGame war mein eigenes PHP-basiertes Spieleportal für den Browser der PS Vita. Ich gestaltete die Startseite, die Navigation und die Spieleübersicht, band Spiele anderer Anbieter ein und probierte einen Offline-Modus aus. Dieser Stand stammt aus dem inneren Projektordner. Die Startseite nennt den 12. Februar 2013.
+
+[Quellstand und Experimente](archive/vitagame/) · [Spieleübersicht als Screenshot](docs/vitagame/spieleuebersicht.jpg)
+
+![VitaGame-Startseite mit blauem Hintergrund und runden Navigationsknöpfen](docs/vitagame/startseite.jpg)
+
+*Browseraufnahme der lokalen Archivvorschau mit dem historischen Layout. Alte Einbettungen und Tracking sind darin deaktiviert.*
 
 ### Browsergame Projekt V2 · Aufbau und Rohstoffe (2013)
 
@@ -41,4 +47,4 @@ Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut
 
 Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet.
 
-Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. PHP, HTML, CSS und JavaScript liegen als Textdateien vor. Fest eingetragene Datenbank-Zugangsdaten, alte externe Einbettungen, private Fotos, Datenbank-Dumps und fremde Spiele und Medien sind ausgelassen. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.
+Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. PHP, HTML, CSS und JavaScript liegen als Textdateien vor. Die historischen Zugangsdaten, externe Einbettungen, private Fotos, Datenbank-Dumps und die alten Spielepakete sind ausgelassen. Die VitaGame-Screenshots dokumentieren die Gestaltung des Portals. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.

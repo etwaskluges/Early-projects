@@ -1,0 +1,27 @@
+<html>
+<head>
+<meta name="keywords" content="Homepage, Webmaster, Homebrew, Games, free, Ps Vita, Ps, Vita, html, html5, 5, java, javascript, fcrasher, wololo, fcrasher, hacks, vitagame, homebrew, exploits, jailbreak, simulator ">
+<meta name="description" content="free Ps Vita Games through Browser ">
+<meta name="DC.Description" content="free games for Vita through Browser html 5 javascript web ">
+<meta name="title" content="VitaGame">
+<meta name="language" content="German, de, deutsch">
+<meta name="author" content="fcrasher">
+<meta name="publisher" content="fcrasher">
+<meta name="copyright" content="fcrasher">
+<meta name="revisit-after" content="after 20 days">
+<meta name="expires" content="2020-12-30">
+<meta name="date" content="2013-02-08">
+<meta name="page-topic" content="Games Ps Vita Homebrew">
+<meta name="page-type" content="Ps Vita Homebrew">
+<meta name="audience" content="alle">
+<meta name="robots" content="index,follow">
+<meta name="pragma" content="no-cache">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Script-Type" content="text/javascript">
+<meta http-equiv="Content-Style-Type" content="text/css">
+</head>
+<body bgcolor="red">
+<h1>Sorry, but this page is just for the PsVita System.</h1>
+<h3>If you want to see that page.You must open it with your PsVita.</h3>
+</body>
+</html>

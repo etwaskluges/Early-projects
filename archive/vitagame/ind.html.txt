@@ -1,0 +1,6 @@
+<html><head><title>Test</title>
+</head><body>
+<script type="text/javascript">
+document.write("So, so, Sie verwenden also " + navigator.appVersion);
+</script>
+</body></html>

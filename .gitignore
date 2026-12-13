@@ -11,3 +11,10 @@
 !/archive/*/*.php.txt
 !/archive/*/*.css.txt
 !/archive/*/*.js.txt
+!/archive/vitagame/README.md
+!/docs/
+/docs/*
+!/docs/vitagame/
+/docs/vitagame/*
+!/docs/vitagame/startseite.jpg
+!/docs/vitagame/spieleuebersicht.jpg
