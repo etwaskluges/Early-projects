@@ -48,10 +48,7 @@ Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut
 | 24. Mai | ScanFiller | Lua-Module namens `login` und `userboard`. Aus Juni ist außerdem ein [separater Web-Prototyp](archive/scanfiller-web/) unter demselben Namen erhalten. |
 | 26. Mai | Musikmodul | Schaltflächen für Wiedergabe, Stopp und Titelwechsel sowie zwei Audiodateien |
 | 27. Mai | Web-App-Modul | Schaltflächen für Zurück und Los in einem Web-App-Experiment |
-
-#### Vatertag · Eine Diashow als Geschenk (Mai 2014)
-
-Zum Vatertag habe ich für meinen Papa eine kleine Android-App gebaut. Zu einem passenden Lied zeigte sie Bilder zum Vatertag und gemeinsame Fotos von uns. Mein Papa hat sich damals sehr über das Geschenk gefreut.
+| 28. Mai | Vatertag | Für meinen Papa habe ich eine Diashow mit Bildern zum Vatertag und gemeinsamen Fotos von uns gebaut, begleitet von einem passenden Lied. Er hat sich damals sehr über das Geschenk gefreut. |
 
 ## Archivstand
 
