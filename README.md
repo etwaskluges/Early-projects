@@ -14,7 +14,7 @@ Ich wollte über den Browser der PS Vita Spiele finden und direkt aufrufen könn
 
 In PHP und MySQL habe ich ausprobiert, wie ein Browser-Strategiespiel den Fortschritt eines Spielers speichert. Man konnte ein Haus bauen oder Eisen abbauen. Die Seite zeigte die verbleibende Zeit an. Beim Aufruf prüfte PHP, ob die Aktion abgeschlossen war und der Spielstand aktualisiert werden konnte.
 
-Zwei Zeilen aus `bau.php` zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
+[Der PHP-Stand von Browsergame V2](archive/browsergame-v2/) enthält die Bau- und Abbauaktionen, die Rohstoffanzeige und die Seitennavigation. Zwei Zeilen aus [bau.php](archive/browsergame-v2/bau.php.txt) zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
 
 ```php
 $zeit=time() + 600;
@@ -33,10 +33,12 @@ Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut
 | Datum im APK | Prototyp | Was sich aus den Dateien ablesen lässt |
 | --- | --- | --- |
 | 24. Mai | Input-Test | Ein frühes Eingabe-Experiment mit paketiertem Lua-Code. Die gestartete App zeigt ein Textfeld für einen Vornamen. |
-| 24. Mai | ScanFiller | Lua-Module namens `login` und `userboard`. Aus Juni ist außerdem ein separater PHP-Prototyp unter demselben Namen erhalten. |
+| 24. Mai | ScanFiller | Lua-Module namens `login` und `userboard`. Aus Juni ist außerdem ein [separater Web-Prototyp](archive/scanfiller-web/) unter demselben Namen erhalten. |
 | 26. Mai | Musikmodul | Schaltflächen für Wiedergabe, Stopp und Titelwechsel sowie zwei Audiodateien |
 | 27. Mai | Web-App-Modul | Schaltflächen für Zurück und Los in einem Web-App-Experiment |
 
 ## Archivstand
 
-Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet. Aus den Corona-Projekten sind hier die fertig gebauten APKs mit paketiertem Lua-Code erhalten. Diese Archivfassung enthält die Projektdokumentation und die oben gezeigten Codezeilen.
+Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet.
+
+Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. PHP, HTML, CSS und JavaScript liegen als Textdateien vor. Fest eingetragene Datenbank-Zugangsdaten, alte externe Einbettungen, private Fotos, Datenbank-Dumps und fremde Spiele und Medien sind ausgelassen. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.

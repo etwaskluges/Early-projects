@@ -1,0 +1,7 @@
+body {
+	background:#0174DF;
+}
+a:link { font-weight:bold; color:silver; text-decoration:none; }
+a:active { font-weight:bold; color:red; text-decoration:underline; }
+a:visited { color:silver; text-decoration:underline; }
+a:hover { color: red;}
