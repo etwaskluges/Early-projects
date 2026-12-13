@@ -26,7 +26,7 @@ VitaGame war mein eigenes PHP-basiertes Spieleportal für den Browser der PS Vit
 
 In PHP und MySQL habe ich ausprobiert, wie ein Browser-Strategiespiel den Fortschritt eines Spielers speichert. Man konnte ein Haus bauen oder Eisen abbauen. Die Seite zeigte die verbleibende Zeit an. Beim Aufruf prüfte PHP, ob die Aktion abgeschlossen war und der Spielstand aktualisiert werden konnte.
 
-[Der PHP-Stand von Browsergame V2](archive/browsergame-v2/) enthält die Bau- und Abbauaktionen, die Rohstoffanzeige und die Seitennavigation. Zwei Zeilen aus [bau.php](archive/browsergame-v2/bau.php.txt) zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
+[Der PHP-Stand von Browsergame V2](archive/browsergame-v2/) enthält die Bau- und Abbauaktionen, die Rohstoffanzeige und die Seitennavigation. Zwei Zeilen aus [bau.php](archive/browsergame-v2/bau.php) zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
 
 ```php
 $zeit=time() + 600;
@@ -53,4 +53,4 @@ Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut
 
 Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet.
 
-Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. PHP, HTML, CSS und JavaScript liegen als Textdateien vor. Die historischen Zugangsdaten, externe Einbettungen, private Fotos, Datenbank-Dumps und die alten Spielepakete sind ausgelassen. Die VitaGame-Screenshots dokumentieren die Gestaltung des Portals. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.
+Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. Die Dateien haben ihre ursprünglichen Endungen. Beim Browsergame V2 fehlen die Datenbank-Zugangsdaten für den Betrieb. Die historischen Zugangsdaten, externe Einbettungen, private Fotos, Datenbank-Dumps und die alten Spielepakete sind ausgelassen. Die VitaGame-Screenshots dokumentieren die Gestaltung des Portals. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.

@@ -7,10 +7,10 @@
 !/archive/browsergame-v2/
 !/archive/scanfiller-web/
 /archive/*/*
-!/archive/*/*.html.txt
-!/archive/*/*.php.txt
-!/archive/*/*.css.txt
-!/archive/*/*.js.txt
+!/archive/*/*.html
+!/archive/*/*.php
+!/archive/*/*.css
+!/archive/*/*.js
 !/archive/vitagame/README.md
 !/docs/
 /docs/*
