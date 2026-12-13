@@ -1,57 +1,57 @@
-# Frühe Softwareprojekte (2013–2014)
+# Early software projects (2013–2014)
 
-**Persönliche Projekte aus meiner Jugend · HTML, CSS, JavaScript, PHP, MySQL und Lua**
+**Personal projects from my teens · HTML, CSS, JavaScript, PHP, MySQL, and Lua**
 
-Meine ersten Erfahrungen in der Softwareentwicklung sammelte ich mit 14 Jahren. Mich interessierte vor allem, wie ich eigene Ideen mit den Möglichkeiten eines Computers umsetzen konnte.
+I started writing software at 14. What interested me most was using a computer to turn my own ideas into something I could try out.
 
-Dafür arbeitete ich mich selbstständig in Webentwicklung, serverseitige Programmierung, Datenbanken und mobile Anwendungsentwicklung ein.
+I taught myself web development, server-side programming, databases, and mobile development along the way.
 
-Dieses Repository dokumentiert ausgewählte erhaltene Projekte aus dieser Zeit: ein Spieleportal für die PS Vita, erste serverseitige Spielmechaniken und meine frühen Android-Prototypen. Die historischen Arbeitsstände wurden für die Veröffentlichung aufbereitet, aber bewusst nicht technisch modernisiert.
+This repository documents a few projects that survived from that period: a game portal for the PS Vita, my first server-side game mechanics, and early Android prototypes. I prepared the surviving files for publication and kept the original technical approach.
 
-## Was ich gebaut habe
+## What I built
 
-### VitaGame · Spieleportal für die PS Vita (2013)
+### VitaGame · A game portal for the PS Vita (2013)
 
-VitaGame war mein eigenes PHP-basiertes Spieleportal für den Browser der PS Vita. Ich gestaltete die Startseite, die Navigation und die Spieleübersicht, band Spiele anderer Anbieter ein und probierte einen Offline-Modus aus. Dieser Stand stammt aus dem inneren Projektordner. Die Startseite nennt den 12. Februar 2013.
+VitaGame was a PHP-based portal for the PS Vita browser. I built the home page, navigation, and game directory, embedded games from other providers, and experimented with an offline mode. This snapshot comes from the original portal directory. The home page dates the site to February 12, 2013.
 
-[Quellstand und Experimente](archive/vitagame/)
+[Source and experiments](archive/vitagame/)
 
-| Startseite | Spieleübersicht |
+| Home page | Game directory |
 | --- | --- |
-| <img src="docs/vitagame/startseite.jpg" width="400" alt="VitaGame-Startseite mit blauem Hintergrund und runden Navigationsknöpfen"> | <img src="docs/vitagame/spieleuebersicht.jpg" width="400" alt="VitaGame-Spieleübersicht mit vier runden Spielekacheln"> |
+| <img src="docs/vitagame/startseite.jpg" width="400" alt="VitaGame home page with a blue background and round navigation buttons"> | <img src="docs/vitagame/spieleuebersicht.jpg" width="400" alt="VitaGame game directory with four round game tiles"> |
 
-*Browseraufnahmen der lokalen Archivvorschau mit dem historischen Layout. Alte Einbettungen und Tracking sind darin deaktiviert.*
+*Screenshots from a local preview using the original layout. Legacy embeds and tracking were disabled in the preview.*
 
-### Browsergame Projekt V2 · Aufbau und Rohstoffe (2013)
+### Browsergame Projekt V2 · Building and resources (2013)
 
-In PHP und MySQL habe ich ausprobiert, wie ein Browser-Strategiespiel den Fortschritt eines Spielers speichert. Man konnte ein Haus bauen oder Eisen abbauen. Die Seite zeigte die verbleibende Zeit an. Beim Aufruf prüfte PHP, ob die Aktion abgeschlossen war und der Spielstand aktualisiert werden konnte.
+I used PHP and MySQL to explore how a browser strategy game could save a player's progress. Players could build a house or mine iron. The page showed how long the action had left. When the page loaded, PHP checked whether the action had finished and updated the saved progress if it had.
 
-[Der PHP-Stand von Browsergame V2](archive/browsergame-v2/) enthält die Bau- und Abbauaktionen, die Rohstoffanzeige und die Seitennavigation. Zwei Zeilen aus [bau.php](archive/browsergame-v2/bau.php) zeigen, wie ich mit Unix-Zeitstempeln gerechnet habe. Die erste setzt beim Start den Zielzeitpunkt zehn Minuten in die Zukunft.
+[The Browsergame V2 source](archive/browsergame-v2/) includes construction and mining actions, the resource display, and navigation. These lines from [bau.php](archive/browsergame-v2/bau.php) show how I used Unix timestamps. When an action started, I set its completion time ten minutes ahead.
 
 ```php
 $zeit=time() + 600;
 ```
 
-Beim Prüfen der Aktion berechnete ich daraus die verbleibenden Sekunden. `ausgabe()` las den gespeicherten Wert aus der Datenbank.
+When checking the action, I calculated the remaining seconds. The `ausgabe()` function read the saved timestamp from the database.
 
 ```php
 $rest = ausgabe("haus_zeit") - time();
 ```
 
-### Corona SDK · Android-Experimente (Mai 2014)
+### Corona SDK · Android experiments (May 2014)
 
-Innerhalb weniger Tage habe ich mehrere Android-Prototypen mit Corona SDK gebaut. Anhand der erhaltenen APKs lassen sich unterschiedliche Schwerpunkte erkennen.
+I built several Android prototypes with Corona SDK over a few days. The surviving APKs show what I was trying out in each one.
 
-| Datum im APK | Prototyp | Was sich aus den Dateien ablesen lässt |
+| Date in the APK | Prototype | What it shows |
 | --- | --- | --- |
-| 24. Mai | Input-Test | Ein frühes Eingabe-Experiment mit paketiertem Lua-Code. Die gestartete App zeigt ein Textfeld für einen Vornamen. |
-| 24. Mai | ScanFiller | Lua-Module namens `login` und `userboard`. Aus Juni ist außerdem ein [separater Web-Prototyp](archive/scanfiller-web/) unter demselben Namen erhalten. |
-| 26. Mai | Musikmodul | Schaltflächen für Wiedergabe, Stopp und Titelwechsel sowie zwei Audiodateien |
-| 27. Mai | Web-App-Modul | Schaltflächen für Zurück und Los in einem Web-App-Experiment |
-| 28. Mai | Vatertag | Für meinen Papa habe ich eine Diashow mit Bildern zum Vatertag und gemeinsamen Fotos von uns gebaut, begleitet von einem passenden Lied. Er hat sich damals sehr über das Geschenk gefreut. |
+| May 24 | Input test | An early input experiment with packaged Lua code. The running app shows a first-name field. |
+| May 24 | ScanFiller | Lua modules named `login` and `userboard`. A separate [web prototype](archive/scanfiller-web/) from June also survived. |
+| May 26 | Music module | Play, stop, and track-switch controls, plus two audio files. |
+| May 27 | Web app module | Back and Go buttons in an early web app experiment. |
+| May 28 | Father's Day | I made my dad a slideshow with Father's Day images and photos of us together, set to a song I picked for the occasion. He was really happy with it. |
 
-## Archivstand
+## Archive notes
 
-Die Jahresangaben der Webprojekte beruhen auf erhaltenen Änderungsdaten und bei VitaGame zusätzlich auf Metadaten der Seite. Für Android habe ich die Zeitstempel im Inneren der APKs verwendet.
+The dates for the web projects come from the surviving file timestamps and, for VitaGame, the page metadata. The Android dates come from timestamps inside the APKs.
 
-Die Dateien unter [archive/](archive/) sind ausgewählte historische Arbeitsstände. Die Dateien haben ihre ursprünglichen Endungen. Beim Browsergame V2 fehlen die Datenbank-Zugangsdaten für den Betrieb. Die historischen Zugangsdaten, externe Einbettungen, private Fotos, Datenbank-Dumps und die alten Spielepakete sind ausgelassen. Die VitaGame-Screenshots dokumentieren die Gestaltung des Portals. Zu den Corona-Apps sind im vorliegenden Bestand die gebauten APKs mit paketiertem Lua-Code erhalten. Die APKs liegen im lokalen Originalarchiv.
+[The archive](archive/) contains selected source snapshots with their original file extensions. Browsergame V2 is missing the database credentials needed to run it. Historical credentials, external embeds, private photographs, database dumps, and the old game packages were omitted. The VitaGame screenshots show the original portal design. The compiled Corona APKs with their packaged Lua code remain in the local archive.

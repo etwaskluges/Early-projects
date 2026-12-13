@@ -1,14 +1,14 @@
-# VitaGame · PHP-Portal und Experimente (2013)
+# VitaGame · PHP portal and experiments (2013)
 
-Dieser Quellstand stammt aus dem inneren VitaGame-Projektordner. Die Dateien dokumentieren das Portal für den Browser der PS Vita und kleine Webexperimente, die im selben Ordner lagen.
+This snapshot comes from the original VitaGame project directory. It contains the portal for the PS Vita browser and some smaller web experiments I kept alongside it.
 
-| Datei | Inhalt |
+| File | Contents |
 | --- | --- |
-| [index.php](index.php) und [oindex.php](oindex.php) | Startseite und frühere Variante |
-| [spiele.php](spiele.php) und [beta.php](beta.php) | Spieleübersicht mit Bildnavigation und Beta-Liste |
-| [home.css](home.css) und [spiele.css](spiele.css) | Positionierung und Gestaltung |
-| [hello.html](hello.html) | Versuch für einen Offline-Modus mit JavaScript-Interaktionen |
-| [calc.php](calc.php) | Browser-Taschenrechner aus dem damaligen Experimentierordner |
-| [nurvita.html](nurvita.html) und [ind.html](ind.html) | Gerätehinweis und kleiner JavaScript-Test |
+| [index.php](index.php) and [oindex.php](oindex.php) | Home page and an earlier version |
+| [spiele.php](spiele.php) and [beta.php](beta.php) | Game directory with image-based navigation and the beta game list |
+| [home.css](home.css) and [spiele.css](spiele.css) | Layout and styling |
+| [hello.html](hello.html) | Offline-mode experiment with JavaScript interactions |
+| [calc.php](calc.php) | Browser calculator from the original experiments folder |
+| [nurvita.html](nurvita.html) and [ind.html](ind.html) | Device compatibility notice and a small JavaScript test |
 
-Der Quellstand dient der Dokumentation des historischen Portals. Historische Tracking-Skripte, Verifizierungswerte, Kontaktdaten und externe Einbettungen sind entfernt. Die Screenshots zeigen die lokale Vorschau mit den vorhandenen Originalgrafiken. Eingebettete Spiele und Bilddateien sind hier ohne separate Kopie dokumentiert.
+The source documents the original portal. Historical tracking scripts, verification tokens, contact details, and external embeds were removed. The screenshots show a local preview using the surviving original artwork. The embedded games and image assets are documented here without separate copies.
