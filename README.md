@@ -1,8 +1,12 @@
-# Frühe Web- und Android-Projekte (2013–2014)
+# Frühe Softwareprojekte (2013–2014)
 
 **Persönliche Projekte aus meiner Jugend · HTML, CSS, JavaScript, PHP, MySQL und Lua**
 
-Mit etwa 14 bis 16 Jahren habe ich ein Spieleportal für den Browser der PS Vita gebaut, mit den Mechaniken eines eigenen Browsergames experimentiert und meine ersten Android-Prototypen mit Corona SDK erstellt.
+Meine ersten Erfahrungen in der Softwareentwicklung sammelte ich mit 14 Jahren. Mich interessierte vor allem, wie ich eigene Ideen mit den Möglichkeiten eines Computers umsetzen konnte.
+
+Dafür arbeitete ich mich selbstständig in Webentwicklung, serverseitige Programmierung, Datenbanken und mobile Anwendungsentwicklung ein.
+
+Dieses Repository dokumentiert ausgewählte erhaltene Projekte aus dieser Zeit: ein Spieleportal für die PS Vita, erste serverseitige Spielmechaniken und meine frühen Android-Prototypen. Die historischen Arbeitsstände wurden für die Veröffentlichung aufbereitet, aber bewusst nicht technisch modernisiert.
 
 ## Was ich gebaut habe
 
